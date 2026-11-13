@@ -1,5 +1,5 @@
 # FMS_LIFO
-Italian Financial Asset Lifo management
+Euro Financial Asset Lifo management
 ## Gestione delle operazioni finanziarie e calcolo delle plusvalenze e minusvalenze con metodo LIFO
 
 Versione 4.0.2
