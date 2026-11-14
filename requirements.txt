@@ -1,0 +1,2 @@
+# Nessuna dipendenza Python esterna.
+# Tkinter può richiedere un pacchetto di sistema separato su Linux.
