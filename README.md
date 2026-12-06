@@ -174,13 +174,13 @@ Il database principale si chiama `pmv_lifo.sqlite3`.
 
 ## **A chi è destinato**
 
-PMV LIFO è pensato per investitori privati e utilizzatori che desiderano mantenere uno storico organizzato delle proprie operazioni finanziarie e ottenere una ricostruzione delle plusvalenze e minusvalenze secondo il metodo LIFO.
+FMS_LIFO è pensato per investitori privati e utilizzatori che desiderano mantenere uno storico organizzato delle proprie operazioni finanziarie e ottenere una ricostruzione delle plusvalenze e minusvalenze secondo il metodo LIFO.
 
 Non richiede conoscenze di database o programmazione per l'utilizzo delle normali funzioni dell'applicazione, anche se l'installazione attuale richiede Python.
 
 ## **Avvertenze**
 
-PMV LIFO è uno strumento di supporto alla gestione e all'analisi delle operazioni finanziarie.
+FMS LIFO è uno strumento di supporto alla gestione e all'analisi delle operazioni finanziarie.
 
 I risultati dipendono dalla correttezza e completezza dei dati inseriti. Il programma non sostituisce una consulenza fiscale o finanziaria e non applica automaticamente tutte le regole fiscali, incluse le eventuali compensazioni e i riporti delle minusvalenze.
 
