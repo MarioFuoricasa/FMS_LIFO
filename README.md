@@ -10,7 +10,7 @@ SQLite
 
 Windows · Linux
 
-**PMV LIFO** è un'applicazione desktop pensata per organizzare e consultare le operazioni relative a strumenti finanziari, ricostruire i lotti di acquisto e calcolare plusvalenze e minusvalenze attraverso il metodo LIFO.
+**FMS LIFO** è un'applicazione desktop pensata per organizzare e consultare le operazioni relative a strumenti finanziari, ricostruire i lotti di acquisto e calcolare plusvalenze e minusvalenze attraverso il metodo LIFO.
 
 L'obiettivo è offrire uno strumento pratico per tenere sotto controllo la propria attività finanziaria, con particolare attenzione alla ricostruzione dello storico delle operazioni e alla produzione di report.
 
